@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">WAYLINE</string>
+    <string name="app_subtitle">Arrow Escape</string>
+    <string name="share_chooser_title">Share your WAYLINE result</string>
+</resources>

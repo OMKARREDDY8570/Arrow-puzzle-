@@ -1,0 +1,25 @@
+# Android / Gradle
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+
+# Signing & Secrets (NEVER COMMIT)
+*.jks
+*.keystore
+keystore.properties
+google-services.json
+local.secrets.properties
+
+# Logs & temp
+*.log
+*.hprof
